@@ -9,7 +9,7 @@ require (
 	github.com/go-sql-driver/mysql v1.11.0
 	github.com/golang-migrate/migrate/v4 v4.20.1
 	github.com/nakamasato/test-db-driver v0.0.0-20230330121357-46698833afb6
-	github.com/onsi/ginkgo/v2 v2.39.1
+	github.com/onsi/ginkgo/v2 v2.40.1
 	github.com/onsi/gomega v1.47.3
 	github.com/prometheus/client_golang v1.25.0
 	go.uber.org/zap v1.28.0
@@ -59,7 +59,7 @@ require (
 	github.com/google/go-cmp v0.7.0 // indirect
 	github.com/google/go-github/v39 v39.2.0 // indirect
 	github.com/google/go-querystring v1.1.0 // indirect
-	github.com/google/pprof v0.0.0-20261211224611-a146631e369a // indirect
+	github.com/google/pprof v0.0.0-20261213200306-ca7c90aa472b // indirect
 	github.com/google/s2a-go v0.1.11 // indirect
 	github.com/google/uuid v1.6.0 // indirect
 	github.com/googleapis/enterprise-certificate-proxy v0.3.26 // indirect
